@@ -24,4 +24,5 @@ Soc-Alert-triage-Splunk-playbook/
 │   ├── splunk-compromise-timeline.png # Splunk attack sequence screenshot
 │   └── incident-report-02.md          # L1 escalation & remediation report (T1110.001)
 └── 3-ioc-automation/
-    └── ioc_checker.py                 # Python script for VirusTotal v3 IP & domain enrichment
+    ├── ioc_checker.py             # Python script for VirusTotal v3 IP & domain enrichment
+    └── ioc-output.png             # Terminal execution proof (demo mode)
