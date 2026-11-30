@@ -1,0 +1,25 @@
+Return-Path: <billing-alert@accounts-verify-example.org>
+Delivered-To: finance.team@corp-example.com
+Received: from mail.accounts-verify-example.org (198.51.100.42)
+        by mx.corp-example.com with ESMTPS id abc123xyz
+        for <finance.team@corp-example.com>; Sun, 29 Nov 2026 09:14:22 +0400 (GST)
+Authentication-Results: mx.corp-example.com;
+        spf=fail (corp-example.com: domain of billing@corp-example.com does not designate 198.51.100.42 as permitted sender);
+        dkim=none;
+        dmarc=fail (p=REJECT)
+From: "Corporate Finance Portal" <billing@corp-example.com>
+Reply-To: <urgent-payments@accounts-verify-example.org>
+To: <finance.team@corp-example.com>
+Subject: URGENT: Overdue Vendor Invoice #INV-88412 - Action Required
+Date: Sun, 29 Nov 2026 09:14:15 +0400
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Finance Team,
+
+Your vendor account has an overdue balance of AED 14,500.00. To avoid service suspension today, verify your payment details immediately at the portal below:
+
+hxxps://login-portal[.]accounts-verify-example[.]org/auth?user=ZmluYW5jZS50ZWFtQGNvcnAtZXhhbXBsZS5jb20=
+
+Regards,
+Billing Operations
