@@ -1,4 +1,4 @@
-**`incident-report-02.md`:**
+
 
 # L1 Incident Triage Report — Case 02: RDP Brute-Force & Account Compromise
 
