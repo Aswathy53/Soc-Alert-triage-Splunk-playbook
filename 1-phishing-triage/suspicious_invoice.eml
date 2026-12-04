@@ -1,0 +1,23 @@
+Return-Path: <billing@micr0soft-support-alerts.com>
+Received: from mail-relay-unknown.ru (185.220.101.42) by mail.corp-example.local; Fri, 04 Dec 2026 08:30:12 +0530
+Authentication-Results: corp-example.local;
+    spf=fail (corp-example.local: domain of billing@micr0soft-support-alerts.com does not designate 185.220.101.42 as permitted sender) smtp.mailfrom=billing@micr0soft-support-alerts.com;
+    dkim=none;
+    dmarc=fail (p=REJECT) header.from=microsoft.com
+From: "Microsoft 365 Billing" <billing@microsoft.com>
+Reply-To: attacker-drop@proton-mail-verify.xyz
+To: a.nair@corp-example.local
+Subject: URGENT: Office 365 Subscription Suspended - Action Required
+Date: Fri, 04 Dec 2026 08:29:55 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear User,
+
+Your Microsoft 365 Business license has expired due to a billing failure. Your mailbox access will be blocked within 2 hours unless you verify your credentials immediately.
+
+Verify your account here:
+https://login-verify-portal.xyz/auth?redirect=aHR0cDovLzE4NS4yMjAuMTAxLjQyL29mZmljZTM2NS1sb2dpbi5waHA=
+
+Regards,
+Microsoft 365 Billing Team
